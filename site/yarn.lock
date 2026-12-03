@@ -715,6 +715,35 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
+"@openobserve/browser-core@0.4.3":
+  version "0.4.3"
+  resolved "https://registry.yarnpkg.com/@openobserve/browser-core/-/browser-core-0.4.3.tgz#e764da76aa2a2f5d897d74eed6740ef18720f0a2"
+  integrity sha512-kfe+SWEs9YlhpmdTBAgNyMOurvUlLkghIlUwUhkWaJ+xqTAEcS862tN7awm+QnTsAVzA5QObpfjVfb7j5UdB0w==
+  dependencies:
+    "@openobserve/js-core" "0.4.3"
+
+"@openobserve/browser-rum-core@0.4.3":
+  version "0.4.3"
+  resolved "https://registry.yarnpkg.com/@openobserve/browser-rum-core/-/browser-rum-core-0.4.3.tgz#9d99393039f9204e811fb4c497b48d05ff106f22"
+  integrity sha512-nLeG/1VWZrqWNw3DVTg1TnH8Q/8R8rWaK5jghzl8/H9q+l+k0eH99DUoDNRWqEj6vkkrbnuQsobn+VWWzyNEwg==
+  dependencies:
+    "@openobserve/browser-core" "0.4.3"
+    "@openobserve/js-core" "0.4.3"
+
+"@openobserve/browser-rum@0.4.3":
+  version "0.4.3"
+  resolved "https://registry.yarnpkg.com/@openobserve/browser-rum/-/browser-rum-0.4.3.tgz#3a5e2320b889eec760fd02497334b167b19e7a8c"
+  integrity sha512-aRhI0SWJ0VFLduHaRQG0WSjOpXfxm2QatIx20MlRgefykds+s1jhMr0jbNyHmhSofiNgoml/DZ0nep8e6l8Ntw==
+  dependencies:
+    "@openobserve/browser-core" "0.4.3"
+    "@openobserve/browser-rum-core" "0.4.3"
+    "@openobserve/js-core" "0.4.3"
+
+"@openobserve/js-core@0.4.3":
+  version "0.4.3"
+  resolved "https://registry.yarnpkg.com/@openobserve/js-core/-/js-core-0.4.3.tgz#e96943e8b1ba5e3f5676d7db38121a221737d295"
+  integrity sha512-TLxcxYzbkmyM+2YCiS6KvAP769HZxBRwhsvTvHD9EqLLgq0wEkQ7sc9ZS55JXM5sZGK/84EAy8CPz/EfMpIdCw==
+
 "@oslojs/encoding@^1.1.0":
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/@oslojs/encoding/-/encoding-1.1.0.tgz#55f3d9a597430a01f2a5ef63c6b42f769f9ce34e"

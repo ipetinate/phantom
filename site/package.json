@@ -16,6 +16,7 @@
     "@fontsource-variable/jetbrains-mono": "^5.3.0",
     "@fontsource-variable/newsreader": "^5.3.0",
     "@iconify-json/fa6-brands": "^1.2.6",
+    "@openobserve/browser-rum": "0.4.3",
     "astro": "^7.3.2",
     "astro-icon": "^1.2.0",
     "vgpu": "^0.4.1"
